@@ -133,7 +133,7 @@ can be imported to convert single frames in your own code. The transformation ru
 
 
 # 5. Other Datasets
-- **[OccuFly](https://markus-42.github.io/multifly/) [CVPR 2026 Oral]:** A real-world aerial RGB benchmark for semantic scene completion (i.e. 3D semantic voxel grids) and metric monocular depth estimation.
+- **[OccuFly](https://markus-42.github.io/publications/2026/occufly/) [CVPR 2026 Oral]:** A real-world aerial RGB benchmark for semantic scene completion (i.e. 3D semantic voxel grids) and metric monocular depth estimation.
 - **[SegFly](https://markus-42.github.io/publications/2026/segfly/) [ECCV 2026]:** Extends OccuFly with 2D semantic maps, additional RGB-thermal image pairs, and corresponding semantic labels.
 
 
